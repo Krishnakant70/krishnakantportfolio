@@ -1,0 +1,6 @@
+{
+  "name": "Corporate Portfolio",
+  "description": "Premium personal portfolio for Krishnakant Prajapati, featuring a dark corporate theme and modern UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
